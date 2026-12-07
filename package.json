@@ -3,21 +3,21 @@
   "version": "0.0.0",
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.5",
-    "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint-config-next": "15.0.4",
-    "eslint-config-turbo": "^2.11.13",
+    "eslint-config-turbo": "^2.11.14",
     "eslint-plugin-only-warn": "^1.2.1",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "5.1.0",
-    "eslint-plugin-turbo": "^2.11.13",
+    "eslint-plugin-turbo": "^2.11.14",
     "husky": "^9.1.7",
-    "knip": "^6.49.0",
-    "lint-staged": "^17.6.3",
-    "prettier": "3.10.1",
-    "syncpack": "^15.3.5",
+    "knip": "^6.53.0",
+    "lint-staged": "^17.7.0",
+    "prettier": "3.10.2",
+    "syncpack": "^15.5.0",
     "tailwindcss": "4.3.5",
-    "turbo": "2.11.13"
+    "turbo": "2.11.14"
   },
   "lint-staged": {
     "*.{js,ts,tsx,md,json}": [

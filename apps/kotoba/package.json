@@ -4,7 +4,7 @@
   "dependencies": {
     "@sentry/nextjs": "^11",
     "dexie": "^4.4.7",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "papaparse": "^5.7.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
