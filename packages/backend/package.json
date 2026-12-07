@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "dependencies": {
     "@repo/typescript-config": "workspace:*",
-    "convex": "^1.51.0"
+    "convex": "^1.51.1"
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",

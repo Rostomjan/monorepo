@@ -3,15 +3,15 @@
   "version": "0.0.0",
   "dependencies": {
     "@rushstack/eslint-patch": "^1.16.1",
-    "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint-config-next": "15.0.4",
     "eslint-config-prettier": "10.1.9",
-    "eslint-config-turbo": "^2.11.13",
+    "eslint-config-turbo": "^2.11.14",
     "eslint-plugin-only-warn": "^1.2.1",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "5.1.0",
-    "eslint-plugin-turbo": "^2.11.13"
+    "eslint-plugin-turbo": "^2.11.14"
   },
   "main": "index.js",
   "private": true

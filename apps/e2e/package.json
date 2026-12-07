@@ -2,12 +2,12 @@
   "name": "e2e",
   "version": "0.0.0",
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@repo/backend": "workspace:*",
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
     "@types/node": "26.6.11",
-    "convex": "^1.51.0",
+    "convex": "^1.51.1",
     "eslint": "^8.57.0",
     "typescript": "7.0.2"
   },
