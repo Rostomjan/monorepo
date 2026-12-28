@@ -2,7 +2,7 @@
   "name": "api",
   "version": "0.0.0",
   "dependencies": {
-    "hono": "^5.0.4"
+    "hono": "^5.0.6"
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
